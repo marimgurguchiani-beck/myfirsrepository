@@ -1,0 +1,39 @@
+@use './variables.scss';
+
+@mixin flex-center($myWidth,$myHeight){
+    width: $myWidth;
+    height: $myHeight;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+%my-c{
+    color: white;
+    padding: 10px;
+}
+.btn{
+    background-color: variables.$webFavoriteColor;
+    width: variables.$webFavoriteWidth;
+    @include flex-center(200px,150px);
+    @extend %my-c;
+    &:hover{
+        height: variables.$webFavoriteHeight;
+    }
+}
+
+
+
+.container{
+    background-color: variables.$webFavoriteColor;
+    width: variables.$webFavoriteWidth;
+    height: variables.$webFavoriteHeight;
+    @include flex-center(200px,150px);
+    transition: 0.5s;
+            &:hover{
+                height: 1000px;
+                .txt{
+                    display: none;
+                }
+            }
+            
+}

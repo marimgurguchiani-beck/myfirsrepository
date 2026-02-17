@@ -1,0 +1,15 @@
+{
+  "name": "untitled-folder-6",
+  "version": "1.0.0",
+  "main": "script.js",
+ "scripts": {
+  "watch:css": "sass --watch style.scss dist/style.css"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "sass": "^1.97.3"
+  }
+}
